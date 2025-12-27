@@ -1,0 +1,8 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.dashboard, name='dashboard'),
+    path('api/stats/', views.api_stats, name='api_stats'),
+    path('api/check/', views.check_now, name='check_now'),
+]
